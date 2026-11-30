@@ -1,0 +1,12 @@
+# Sorties de compilation STM32CubeIDE
+Debug/
+Release/
+
+# Fichiers temporaires
+*.log
+st-link_gdbserver_log.txt
+.metadata/
+
+# Divers
+Thumbs.db
+Desktop.ini
